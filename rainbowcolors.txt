@@ -1,1 +1,2 @@
-red is the first color in rainbow
+Red  is the first color in rainbow
+Orange is the second color in rainbow
