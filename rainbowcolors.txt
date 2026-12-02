@@ -1,2 +1,3 @@
 Red  is the first color in rainbow
 Orange is the second color in rainbow
+Yellow is the third color in rainbow
